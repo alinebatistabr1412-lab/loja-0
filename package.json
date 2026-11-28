@@ -1,1 +1,13 @@
-{"name":"helmer","private":true,"type":"module","scripts":{"start":"node server.mjs","dev":"node --watch server.mjs"},"engines":{"node":">=22.13"}}
+{
+  "name": "lojas-helmer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p dist && cp -R public/* dist/ 2>/dev/null || true",
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
