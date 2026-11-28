@@ -1,0 +1,4 @@
+project_id = "ldkefcuftctfjkgrszav"
+
+[functions.save-external-order]
+verify_jwt = false

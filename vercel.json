@@ -1,0 +1,45 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/api/blackcat/sales/:id/status",
+      "destination": "/api/blackcat/status?id=:id"
+    },
+    {
+      "source": "/api/invictus/transactions/:id",
+      "destination": "/api/invictus/status?id=:id"
+    },
+    {
+      "source": "/api/zuckpay/status/:id",
+      "destination": "/api/zuckpay/status?transactionId=:id"
+    },
+    {
+      "source": "/api/pingupag/status/:hash",
+      "destination": "/api/pingupag/status?hash=:hash"
+    },
+    {
+      "source": "/checkout",
+      "destination": "/checkout/index.html"
+    },
+    {
+      "source": "/checkout/(.*)",
+      "destination": "/checkout/index.html"
+    },
+    {
+      "source": "/upsell",
+      "destination": "/checkout/index.html"
+    },
+    {
+      "source": "/upsell/(.*)",
+      "destination": "/checkout/index.html"
+    },
+    {
+      "source": "/up",
+      "destination": "/checkout/index.html"
+    },
+    {
+      "source": "/up/(.*)",
+      "destination": "/checkout/index.html"
+    }
+  ]
+}
