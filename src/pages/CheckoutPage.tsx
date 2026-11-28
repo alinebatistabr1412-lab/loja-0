@@ -127,7 +127,7 @@ const normalizeQrCodeImage = (value?: string) => {
 const SOCIAL_PROOFS = [
   {
     title: "Compra Segura",
-    text: "Seu pagamento PoupeGás é protegido com segurança criptografada em todas as compras.",
+    text: "Seu pagamento nas Lojas Helmer é protegido com segurança criptografada em todas as compras.",
     image: "https://assetsglobalbr.com/u/testimonies/ce4bb093.jpg",
   },
   {
@@ -209,7 +209,7 @@ const CheckoutFooter = () => (
       <div className="flex flex-col items-center gap-1 text-[10px] sm:text-xs text-[#8E9196] font-medium uppercase tracking-wider text-center">
         <p>CNPJ: 54.148.971/0001-38</p>
         <p>Avenida Brigadeiro Faria Lima, 2369, São Paulo, SP</p>
-        <p>POUPEGÁS | Todos os direitos reservados</p>
+        <p>LOJAS HELMER | Todos os direitos reservados</p>
       </div>
     </div>
   </div>
@@ -1128,8 +1128,8 @@ const CheckoutPage = () => {
         <div className="max-w-lg mx-auto flex items-center justify-between px-4 py-3">
           <div className="flex items-center">
             <img 
-              src="/logo-poupegas.png" 
-              alt="POUPEGÁS" 
+              src="/img/logo.webp" 
+              alt="Lojas Helmer" 
               className="h-10 sm:h-12 w-auto object-contain" 
             />
           </div>
@@ -1152,7 +1152,7 @@ const CheckoutPage = () => {
           color: "#1C3C5F",
         }}
       >
-        🎉 Parabéns! Você garantiu <span className="underline decoration-2">Frete Grátis</span> no seu <span className="font-black">PoupeGás</span>.
+        🎉 Parabéns! Você garantiu <span className="underline decoration-2">Frete Grátis</span> no seu pedido <span className="font-black">Lojas Helmer</span>.
       </div>
 
       <div className="max-w-lg mx-auto px-4">
@@ -1527,7 +1527,9 @@ const CheckoutPage = () => {
                   <label className={`flex items-center justify-between border rounded-lg p-3.5 cursor-pointer transition-all ${shippingOption === "correios" ? "border-primary bg-primary/5" : "border-border"}`}>
                     <div className="flex items-center gap-3">
                       <input type="radio" checked={shippingOption === "correios"} onChange={() => setShippingOption("correios")} className="accent-black" />
-                      <img src="/logo-correios.png" alt="Correios" className="h-7 w-7 object-contain" />
+                      <div className="h-9 w-9 p-1 bg-white border border-gray-200/80 rounded-lg shadow-xs flex items-center justify-center shrink-0">
+                        <img src="/logo-correios.png" alt="Correios" className="h-full w-full object-contain" />
+                      </div>
                       <div>
                         <p className="text-sm font-semibold">Frete Grátis</p>
                         <p className="text-xs text-muted-foreground">7 a 10 dias úteis</p>
@@ -1538,7 +1540,9 @@ const CheckoutPage = () => {
                   <label className={`flex items-center justify-between border rounded-lg p-3.5 cursor-pointer transition-all ${shippingOption === "sedex" ? "border-primary bg-primary/5" : "border-border"}`}>
                     <div className="flex items-center gap-3">
                       <input type="radio" checked={shippingOption === "sedex"} onChange={() => setShippingOption("sedex")} className="accent-black" />
-                      <img src="/logo-jadlog.png" alt="Jadlog" className="h-7 w-7 object-contain" />
+                      <div className="h-9 w-9 p-1 bg-white border border-gray-200/80 rounded-lg shadow-xs flex items-center justify-center shrink-0">
+                        <img src="/logo-jadlog.png" alt="Jadlog" className="h-full w-full object-contain" />
+                      </div>
                       <div>
                         <p className="text-sm font-semibold">Entrega Expressa</p>
                         <p className="text-xs text-muted-foreground">2 a 4 dias úteis</p>

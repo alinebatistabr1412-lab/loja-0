@@ -41,23 +41,23 @@ const CART_STORAGE_KEY = "checkout_cart_items";
 
 const DEFAULT_PRODUCT: CartItem = {
   product: {
-    id: "poupegas-01-economizador",
-    name: "POUPEGAS - Economizador de Gas para fogao residencial",
-    price: 39.90,
-    originalPrice: 99.90,
-    image: "/images/Produto_poupegas.webp",
-    images: ["/images/Produto_poupegas.webp"],
-    category: "Cozinha",
+    id: "jogo-de-louca",
+    name: "Jogo de louça em cerâmica - Lojas Helmer",
+    price: 149.00,
+    originalPrice: 189.00,
+    image: "/img/cozinha.jpg",
+    images: ["/img/cozinha.jpg"],
+    category: "Casa & Cozinha",
     rating: 4.9,
     reviews: 1207,
-    description: "Economizador de gas residencial POUPEGAS.",
-    features: ["Frete gratis", "Facil instalacao", "1 ano de garantia", "5 anos de validade"],
+    description: "Cerâmica para compor a mesa e servir as refeições.",
+    features: ["Frete grátis", "10x sem juros", "5% OFF no Pix"],
     inStock: true,
     badge: "OFERTA",
     offerHash: "off_01m5kxh7zxvff29296d66aa04p",
   },
   quantity: 1,
-  variantLabel: "01 ECONOMIZADOR",
+  variantLabel: "Jogo padrão",
 };
 
 export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {

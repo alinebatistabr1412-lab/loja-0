@@ -93,7 +93,7 @@ export async function createInvictusPix(params: CreatePixParams): Promise<Invict
     amount: finalAmountCents,
     paymentMethod: "pix",
     customer: {
-      name: (params.customer.name || "").trim() || "Cliente PoupeGás",
+      name: (params.customer.name || "").trim() || "Cliente Lojas Helmer",
       email: (params.customer.email || "").trim() || "cliente@email.com",
       document: cleanDoc,
       phone: cleanPhone,
@@ -102,7 +102,7 @@ export async function createInvictusPix(params: CreatePixParams): Promise<Invict
     pix: {
       expirationInSeconds: 1800,
     },
-    description: params.description || "PoupeGás Economizador",
+    description: params.description || "Pedido Lojas Helmer",
     tracking: params.tracking,
     metadata: params.tracking,
     ...(params.tracking?.utm_source && { utm_source: params.tracking.utm_source }),
